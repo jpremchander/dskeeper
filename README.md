@@ -4,76 +4,64 @@ This repository tracks real-world cybersecurity threats,
 vulnerabilities, and exploitation activity for continuous learning.
 
 ---
-## 📅 2026-12-10
+## 📅 2026-12-11
 
-### 📰 The Hacker's Toolkit Is Already on Your Endpoints — This Webinar Shows How to Spot It
-**Category:** 📅 Webinar/Event, 💡 Expert Insight
-**Time:** 13:58 UTC
-
-**Summary:**  
-Your security team sees PowerShell running on an endpoint. It's a legitimate Windows utility, used every day by IT administrators.  But this time, it could be an attacker.  How would your team tell the difference?  In Bitdefender's 2025 analysis of 700,000 incidents, living-off-the-land (LOTL) binaries appeared in 84% of attacks. Yet malicious activity represents only a tiny fraction of everyday
-
-🔗 [Read Full Article](https://thehackernews.com/2026/12/the-hackers-toolkit-is-already-on-your.html)
-
-
----
-
-### 📰 Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs
+### 📰 GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls
 **Category:** 📰 News
-**Time:** 13:58 UTC
+**Time:** 09:03 UTC
 
 **Summary:**  
-Microsoft haș disclosed details of a ClickFix campaign targeting cryptocurrency users to install a malicious browser extension and abuse a legitimate artificial intelligence (AI) coding agent.  "The campaign uses a fake CAPTCHA to instruct targets to paste a PowerShell command into the Windows Run dialog box," the tech giant said. "The command downloads an installer that adds a malicious PDF
+GitLab has been hiding instructions for AI coding agents inside issue and task pages, known in the product as work items, since its 19.2 release cycle in July.  The hidden block ships in the product itself, and one of its instructions sends agents to a file on gitlab.com that the company can change at any time. An agent that reads an issue on an organization's own server and follows that link
 
-🔗 [Read Full Article](https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html)
+🔗 [Read Full Article](https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html)
 
 
 ---
 
-### 📰 Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups
-**Category:** 🔴 Vulnerability
-**Time:** 13:58 UTC
+### 📰 Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates
+**Category:** 📰 News
+**Time:** 09:03 UTC
 
 **Summary:**  
-A critical flaw in Apache HTTP Server's HTTP/2 module allows a remote attacker to corrupt the server's memory, crash one of its child processes, and potentially lead to remote code execution.  Only servers that have HTTP/2 turned on and that perform reverse DNS lookups of a client's address are affected. Version 2.4.72, released yesterday, fixes the flaw.  The Apache Software Foundation
+The iPhone of Thai opposition leader Natthaphong Ruengpanyawut was hacked at least 5 times between February and June with spyware made by Paragon, the University of Toronto's Citizen Lab said in a report published yesterday.  Some functions of the spyware, including message theft, were designed to survive restarts and iOS updates. The lab has not attributed the attacks to any customer of the
 
-🔗 [Read Full Article](https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html)
+🔗 [Read Full Article](https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html)
 
 
 ---
 
-### 📰 Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw
-**Category:** 🔴 Vulnerability
-**Time:** 13:58 UTC
+### 📰 Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass
+**Category:** 🔴 Vulnerability, 💡 Expert Insight
+**Time:** 09:03 UTC
 
 **Summary:**  
-Threat actors have been observed attempting to break into Ivanti IT Service Management (ITSM) and execute arbitrary code, according to telemetry data from Previdian.  The threat intelligence firm said it observed an exploitation attempt targeting Ivanti ITSM through its global honeypot network. The activity took the form of a crafted HTTP POST request containing a JSON-based .NET
+Citrix has published security updates to address multiple security flaws in customer-managed NetScaler ADC, NetScaler Gateway, and NetScaler Console products.  "As part of our commitment to continuously improving product security, Cloud Software Group has expanded its secure development lifecycle by integrating advanced, AI-assisted code analysis to proactively identify and remediate potential
 
-🔗 [Read Full Article](https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html)
+🔗 [Read Full Article](https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html)
 
 
 ---
 
-### 📰 F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability
-**Category:** 🔴 Vulnerability
-**Time:** 13:58 UTC
+### 📰 Hackers Use Malicious Chrome Extension to Hijack Bank Transfers and Hide Payment Fraud
+**Category:** 📅 Webinar/Event
+**Time:** 09:03 UTC
 
 **Summary:**  
-Two security vulnerabilities impacting F5 BIG-IP Access Policy Manager (APM), AI Guardrails, and AI Red Team have come under active exploitation, F5 said Wednesday.  The first of the two flaws is CVE-2026-144435 (CVSS v3 score: 6.5/CVSS v4 score: 8.5), which affects the Web Interface of F5 AI Guardrails and F5 AI Red Team.  "When the CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL configuration is set
+Attackers are using a malicious Chrome extension to take over online banking sessions and quietly reroute victims' money, the Milan-based fraud-prevention company Cleafy said this week.  The kit, which the company calls WalletLink, runs inside the browser on a victim's Windows computer and changes the recipient, and sometimes the amount, of a transfer the victim makes themselves.  It is also
 
-🔗 [Read Full Article](https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html)
+🔗 [Read Full Article](https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html)
 
 
 ---
 
-### 📰 Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access
+### 📰 Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability
 **Category:** 🔴 Vulnerability
-**Time:** 13:58 UTC
+**Time:** 09:03 UTC
 
 **Summary:**  
-Cisco has released security updates for a Critical-severity security flaw impacting Secure Email Gateway that has come under active exploitation in the wild.  The vulnerability, tracked as CVE-2026-131530 (CVSS score: 6.5), is a case of code injection impacting the Anti-Spam engine of Cisco AsyncOS Software for Cisco Secure Email Gateway that could allow an unauthenticated, remote attacker to
+Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild.  The vulnerability, CVE-2026-105519 (CVSS score: 8.1), is a case of remote code execution arising from improper resolution of path equivalence.  "Successful exploitation requires an affected application to use ASP.NET Forms
 
-🔗 [Read Full Article](https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html)
+🔗 [Read Full Article](https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html)
 
 
 ---
