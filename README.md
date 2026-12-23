@@ -6,98 +6,62 @@ vulnerabilities, and exploitation activity for continuous learning.
 ---
 ## 📅 2026-12-23
 
-### 📰 DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers
-**Category:** 📰 News
-**Time:** 13:27 UTC
-
-**Summary:**  
-A flaw in DNSSEC validation allowed three widely used DNS resolvers, BIND, Knot Resolver, and PowerDNS Recursor, to return forged addresses for nonexistent names and mark the answers as authenticated.  An attacker needed only a DNSSEC-signed domain of their own to make a vulnerable resolver serve forged answers for nonexistent names in the parent zone above it, without intercepted traffic or
-
-🔗 [Read Full Article](https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html)
-
-
----
-
-### 📰 548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability
+### 📰 Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner
 **Category:** 🔴 Vulnerability
-**Time:** 13:27 UTC
+**Time:** 22:44 UTC
 
 **Summary:**  
-The Linux kernel project announced 548 CVEs in a single day yesterday, 71% more than in the previous two weeks combined.  Among them is a 14-year-old flaw in the TUN network driver that allows an unprivileged local user to read kernel memory on systems that allow that user to create the namespaces and virtual network devices the attack requires.  The fix is already in the stable kernels released
+Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026.  In total, OSS Scanner is estimated to have sent 85,077 vulnerability reports as of December 15, 2026. Across all patches, the median time to fix was 6.6 days across all
 
-🔗 [Read Full Article](https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html)
+🔗 [Read Full Article](https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html)
 
 
 ---
 
-### 📰 Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach
+### 📰 New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords
 **Category:** 📰 News
-**Time:** 13:27 UTC
+**Time:** 22:44 UTC
 
 **Summary:**  
-Credentials exposed in last week's breach of Redis's development systems have been used to gain unauthorized access, the company said yesterday.  It has restricted the access it found, is still seeing attempts to use the exposed credentials, and has identified no additional affected customers.  Which systems the credentials unlocked, when the access began, and who was behind it remain
+Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific region, particularly in Southeast Asia.  "Via a single corrupted agent, a single or small group of threat actors are taking over corporate WhatsApp accounts, sending fake invoices to customers and stealing further email, cloud and bank account
 
-🔗 [Read Full Article](https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html)
+🔗 [Read Full Article](https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html)
 
 
 ---
 
-### 📰 Why Helpdesk Verification Has to Work Both Ways
-**Category:** 📰 News
-**Time:** 13:27 UTC
-
-**Summary:**  
-A Teams message arrives from "IT Service Desk." Teams marks the sender as external, but the request sounds routine. There's a problem with the employee's mailbox, and IT needs a quick remote session to fix it. Could they open Quick Assist and enter the code IT is about to send?  Add the time pressure most social engineering relies on, and it's the kind of request that can catch even a careful
-
-🔗 [Read Full Article](https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html)
-
-
----
-
-### 📰 Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets
+### 📰 Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords
 **Category:** 🔴 Vulnerability
-**Time:** 13:27 UTC
+**Time:** 22:44 UTC
 
 **Summary:**  
-A cluster of nine news sites in the U.A.E., Turkey, Argentina, Venezuela, Nigeria, and Georgia has been observed serving the Coruna and DarkSword exploit chains.  This includes the website of Khaleej Times ("khaleejtimes[.]com"), one of the Gulf's largest English-language newspapers and digital news outlets.  "Add the ten media brands reached by November's Optimizely supply-chain attack,
+A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console's most privileged account.  MongoDB disclosed the flaw, tracked as CVE-2026-155101, yesterday and says it affects installations that let new users register themselves, a setting the company calls the default.  Ops Manager is
 
-🔗 [Read Full Article](https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html)
+🔗 [Read Full Article](https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html)
 
 
 ---
 
-### 📰 Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins
-**Category:** 📰 News
-**Time:** 13:27 UTC
+### 📰 Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code
+**Category:** 🔴 Vulnerability
+**Time:** 22:44 UTC
 
 **Summary:**  
-The attacker who broke into Scylla Cloud last week got back in on Saturday, using stolen credentials that ScyllaDB had already deleted from its Jenkins build server, according to NebuSec, the incident response firm the database company hired to investigate. The services that had issued those credentials still accepted them.  The attacker got into the cloud database service last week through a
+Grafana Labs has patched a critical vulnerability in Grafana, its monitoring and dashboard software, that could crash a server and "could be used to execute arbitrary code as the Grafana process," the company said in an advisory yesterday.  The flaw is reachable by any user with the Viewer role, which lets someone view dashboards but not edit them, and by visitors without accounts on
 
-🔗 [Read Full Article](https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html)
+🔗 [Read Full Article](https://thehackernews.com/2026/12/grafana-patches-critical-sql.html)
 
 
 ---
 
-### 📰 WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats
+### 📰 Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware
 **Category:** 📰 News
-**Time:** 13:27 UTC
+**Time:** 22:44 UTC
 
 **Summary:**  
-WhatsApp has begun rolling out hybrid post-quantum protection for the end-to-end encryption of one-on-one chats on mobile and the web, parent company Meta said on Monday.  The upgrade pairs the existing encryption with newer methods designed to withstand future quantum computers. The risk it addresses is that chats recorded today could be decrypted years from now.  Those chats are encrypted
+Cybersecurity researchers have disclosed details of a campaign in which a Russian-language operator used an artificial intelligence (AI)-powered penetration testing tool to compromise five gaming and software download websites and replace legitimate downloads with malware that grants the attacker remote access to infected computers.  The five affected sites are Vimm's Lair, MyRealGames, Ziperto,
 
-🔗 [Read Full Article](https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html)
-
-
----
-
-### 📰 Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created
-**Category:** 📰 News
-**Time:** 13:27 UTC
-
-**Summary:**  
-Attackers who gained access to customers' Microsoft environments using credentials stolen from Ivanti's cloud service desk created their own secrets for other applications there and signed in with them, Microsoft said.  That means replacing the stolen credentials alone can leave the attackers a way back in.  The company matched key IDs recorded in later successful sign-ins to client secrets that
-
-🔗 [Read Full Article](https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html)
+🔗 [Read Full Article](https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html)
 
 
 ---
