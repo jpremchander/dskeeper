@@ -6,50 +6,38 @@ vulnerabilities, and exploitation activity for continuous learning.
 ---
 ## 📅 2026-12-24
 
-### 📰 Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure
+### 📰 PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers
+**Category:** 🔴 Vulnerability
+**Time:** 22:38 UTC
+
+**Summary:**  
+PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks.  The software company said it has received confidential briefings from security intelligence groups and Anthropic's security research lab about
+
+🔗 [Read Full Article](https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html)
+
+
+---
+
+### 📰 Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals
 **Category:** 📰 News
-**Time:** 13:35 UTC
+**Time:** 22:38 UTC
 
 **Summary:**  
-Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure.  According to JFrog, the campaign involves more than 40 systematically named repositories featuring malicious pickle payloads, crafted model files, malformed SafeTensors objects, and probes for
+The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300 payment pages in eight countries.  Guardio Labs, which shared its findings with The Hacker News ahead of publication, said the payment pages are associated with portals for parking fines, utility
 
-🔗 [Read Full Article](https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html)
+🔗 [Read Full Article](https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html)
 
 
 ---
 
-### 📰 Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw
-**Category:** 🔴 Vulnerability
-**Time:** 13:35 UTC
+### 📰 ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories
+**Category:** 📰 News
+**Time:** 22:38 UTC
 
 **Summary:**  
-Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned.  The three critical-severity security flaws are listed below -     CVE-2026-107101 (CVSS score: 9.2) - An authentication bypass via host header injection vulnerability that could allow an attacker to gain access to protected information.
+A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work.  The people suspected of hijacking a newsroom's confidential tip line seem to have kept regular office hours, too. For several weeks, researchers were able to get a pretty good idea of which time zone they worked in just by keeping track of when they replied.  That leaves the
 
-🔗 [Read Full Article](https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html)
-
-
----
-
-### 📰 Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server
-**Category:** 🔴 Vulnerability
-**Time:** 13:35 UTC
-
-**Summary:**  
-Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday.  An attacker who can intercept a session signed with the AES-GMAC algorithm could forge session traffic and read, change, or delete any files the signed-in user can access, without having an account on the server.
-
-🔗 [Read Full Article](https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html)
-
-
----
-
-### 📰 Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files
-**Category:** 🔴 Vulnerability
-**Time:** 13:35 UTC
-
-**Summary:**  
-The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.  The vulnerabilities are listed below -     CVE-2026-156441 (CVSS v3 score: 9.1) - A missing authentication for critical function
-
-🔗 [Read Full Article](https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html)
+🔗 [Read Full Article](https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html)
 
 
 ---
