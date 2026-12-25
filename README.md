@@ -6,62 +6,38 @@ vulnerabilities, and exploitation activity for continuous learning.
 ---
 ## 📅 2026-12-25
 
-### 📰 Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords
+### 📰 Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites
 **Category:** 📰 News
-**Time:** 13:26 UTC
+**Time:** 22:39 UTC
 
 **Summary:**  
-Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026.  "It keeps the command set and response formats of earlier builds, but its code is rewritten from scratch and now uses X25519 key agreement, ChaCha20 encryption, LZMA
+Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites.  "The addresses 103.69.197[.]43 and 103.69.197[.]44 belong to an Indonesian university network and are one FreeBSD-based OPNsense firewall," Censys researchers Andrew Northern and
 
-🔗 [Read Full Article](https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html)
+🔗 [Read Full Article](https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html)
 
 
 ---
 
-### 📰 Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track
+### 📰 Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds
 **Category:** 🔴 Vulnerability
-**Time:** 13:26 UTC
+**Time:** 22:39 UTC
 
 **Summary:**  
-An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted.  The result, disclosed this week by security researcher Abhinav Agarwal, is one of three ways he found to get past client certificate authentication in wolfSSL, a TLS library that servers and embedded devices
+Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said.  It called the loss "a small amount" of corporate cash and said the bug has been patched, that there was no access to its systems or accounts, and that customer funds were not affected.  "Earlier this morning we detected a deposit processing bug that was exploited
 
-🔗 [Read Full Article](https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html)
+🔗 [Read Full Article](https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html)
 
 
 ---
 
-### 📰 iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap
-**Category:** 🔴 Vulnerability
-**Time:** 13:26 UTC
-
-**Summary:**  
-A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday.  Apple fixed the flaw, tracked as CVE-2026-114015, on Monday in iOS 27.3.1. The advisory that accompanied the fix described only a risk of traffic interception.  Research by the
-
-🔗 [Read Full Article](https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html)
-
-
----
-
-### 📰 Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL
+### 📰 Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version
 **Category:** 📰 News
-**Time:** 13:26 UTC
+**Time:** 22:39 UTC
 
 **Summary:**  
-A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four minutes yesterday.The altered listing carried fresh signatures that verify against the project's marketplace signing key, researchers found, hours after that key and other CI
+Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page.  The attack goes through the database management tool's PostgreSQL connection code. Its maintainer rates the flaw 9.8 out of 10 in a security advisory published today and says the official Docker image is affected as it ships.  Updating the usual
 
-🔗 [Read Full Article](https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html)
-
-
----
-
-### 📰 Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian
-**Category:** 📰 News
-**Time:** 13:26 UTC
-
-**Summary:**  
-Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges.  The modification, which originally occurred in December 2025, affects versions 2.3-46 through 2.3-53, Google security researcher Charlie Schaezlein reported on the oss-security mailing list. Anacron is a Linux time-based job
-
-🔗 [Read Full Article](https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html)
+🔗 [Read Full Article](https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html)
 
 
 ---
